@@ -6,7 +6,7 @@ bridge or slip onto the ferry, find a nest, raise pups, and try not to die. Ever
 choice has a visible cost, risky choices can kill you, and every death ends with a
 short scene that explains how it happened. English and Chinese.
 
-**Play:** https://<github-username>.github.io/the-other-new-yorkers/
+**Play:** https://fengtinglu1020-bot.github.io/the-other-new-yorkers-site/
 
 ## Team
 - Nantong Fu
